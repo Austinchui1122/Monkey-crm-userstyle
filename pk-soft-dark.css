@@ -1,0 +1,86 @@
+/* pk-soft-dark v1.2 */
+/* Pest Killer CRM - soft dark overrides, applied on top of Night Eye dark mode. Never touches appointment colour bars. */
+
+/* 1) Surfaces */
+html, body, body.bg-gray-100 { background-color: #222834 !important; }
+body { color: #d9dde6 !important; }
+.bg-white { background-color: #2b313d !important; }
+.bg-gray-50 { background-color: #333a48 !important; }
+.bg-gray-100 { background-color: #363d4b !important; }
+.bg-gray-200 { background-color: #3d4555 !important; }
+.bg-gray-300 { background-color: #485164 !important; }
+.bg-gray-500.opacity-75 { background-color: #0b0e13 !important; }
+[role=switch] .bg-white { background-color: #d9dde6 !important; }
+
+/* 2) Text */
+.text-black, .text-gray-900, .text-gray-800 { color: #d9dde6 !important; }
+.text-gray-700, .text-gray-600 { color: #b4bccb !important; }
+.text-gray-500 { color: #929cb0 !important; }
+.text-gray-400 { color: #8a94a8 !important; }
+
+/* 3) Borders */
+*, ::before, ::after { border-color: #3d4556; }
+.border-gray-100, .border-gray-200 { border-color: #3d4556 !important; }
+.border-gray-300, .border-gray-400 { border-color: #485064 !important; }
+
+/* 4) Forms, selects, date picker, dialogs */
+input[type=text], input[type=search], input[type=email], input[type=number], input[type=tel], input[type=url], input[type=password], input[type=date], input[type=time], input[type=datetime-local], input[type=month], input:not([type]), select, textarea, .form-input, .form-select, .form-textarea, .form-multiselect { background-color: #333a48 !important; border-color: #485064 !important; color: #d9dde6 !important; }
+input::placeholder, textarea::placeholder { color: #8089a0 !important; }
+input[type=checkbox]:not(:checked), input[type=radio]:not(:checked) { background-color: #333a48 !important; border-color: #586278 !important; }
+.v-select .vs__dropdown-toggle { background-color: #333a48 !important; border-color: #485064 !important; }
+.v-select .vs__selected, .v-select .vs__selected *, .v-select .vs__search { color: #d9dde6 !important; }
+.v-select .vs__search { background-color: transparent !important; }
+.v-select .vs__clear, .v-select .vs__open-indicator { fill: #98a3b6 !important; background-color: transparent !important; }
+.v-select.vs--disabled .vs__dropdown-toggle { background-color: #2f3541 !important; }
+.vs__dropdown-menu { background-color: #333a48 !important; border-color: #485064 !important; color: #d9dde6 !important; }
+.vs__dropdown-option { color: #d9dde6 !important; }
+.vs__dropdown-option--highlight { background-color: #2f7fb5 !important; color: #ffffff !important; }
+.dp__theme_light { --dp-background-color: #333a48; --dp-text-color: #d9dde6; --dp-hover-color: #3d4555; --dp-hover-text-color: #ffffff; --dp-primary-color: #2f7fb5; --dp-primary-text-color: #ffffff; --dp-secondary-color: #8a94a8; --dp-border-color: #485064; --dp-menu-border-color: #485064; --dp-border-color-hover: #586278; --dp-disabled-color: #2f3541; --dp-disabled-color-text: #8a94a8; --dp-icon-color: #98a3b6; --dp-hover-icon-color: #d9dde6; }
+.dp__main { background-color: transparent !important; }
+.dp__menu, .dp__overlay, .dp__action_row { background-color: #333a48 !important; border-color: #485064 !important; color: #d9dde6 !important; }
+.dp__active_date, .dp__overlay_cell_active { background-color: #2f7fb5 !important; color: #ffffff !important; }
+.dp__cell_offset { color: #8089a0 !important; }
+.swal2-popup { background-color: #333a48 !important; color: #d9dde6 !important; }
+.swal2-title, .swal2-html-container { color: #d9dde6 !important; }
+
+/* 5) Calendar (FullCalendar) */
+.calendar { background-color: #2b313d !important; color: #d9dde6 !important; }
+.fc { --fc-page-bg-color: #2b313d; --fc-border-color: #3d4556; --fc-neutral-bg-color: #333a48; --fc-neutral-text-color: #98a3b6; --fc-today-bg-color: #2e3a4d; --fc-list-event-hover-bg-color: #363e4c; --fc-highlight-color: rgba(77,163,212,.16); }
+.fc-theme-standard td, .fc-theme-standard th, .fc-theme-standard .fc-scrollgrid, .fc-theme-standard .fc-list { border-color: #3d4556 !important; }
+.fc .fc-scrollgrid-section-sticky > * { background-color: #2b313d !important; }
+.fc .fc-col-header-cell { background-color: #333a48 !important; }
+.fc .fc-toolbar-title { color: #e3e6ed !important; }
+.fc .fc-col-header-cell-cushion, .fc .fc-daygrid-day-top { color: #a9b2c3 !important; }
+.fc .fc-day-sat .fc-col-header-cell-cushion, .fc .fc-day-sat .fc-daygrid-day-top { color: #8fcf9f !important; }
+.fc .fc-day-sun .fc-col-header-cell-cushion, .fc .fc-day-sun .fc-daygrid-day-top { color: #e89a9a !important; }
+.fc .fc-day-today .fc-daygrid-day-top { background-color: #2f7fb5 !important; color: #ffffff !important; }
+.fc .fc-daygrid-day.fc-day-today, .fc .fc-timegrid-col.fc-day-today { background-color: #2e3a4d !important; }
+.fc .fc-day-other { opacity: .5 !important; }
+.fc .fc-highlight { background-color: rgba(77,163,212,.16) !important; }
+.fc .fc-daygrid-dot-event { color: #d9dde6 !important; }
+.fc .fc-daygrid-dot-event:hover { background-color: #363e4c !important; }
+.fc .content-time { color: #98a3b6 !important; }
+.fc .fc-timegrid-col-events .content-time { color: #ffffff !important; }
+.fc .fc-timegrid-slot-label, .fc .fc-timegrid-axis-cushion, .fc .fc-list-event-time { color: #a9b2c3 !important; }
+.fc .fc-timegrid-event, .fc .fc-timegrid-more-link { box-shadow: 0 0 0 1px #2b313d !important; }
+.fc .fc-timegrid-divider { background-color: #333a48 !important; }
+.fc .fc-list-day-cushion { background-color: #333a48 !important; color: #c3cad8 !important; }
+.fc .fc-list-sticky .fc-list-day > * { background-color: #2b313d !important; }
+.fc .fc-list-event:hover td { background-color: #363e4c !important; }
+.fc .fc-popover { background-color: #333a48 !important; border-color: #485064 !important; }
+.fc .fc-popover-header { background-color: #3d4555 !important; color: #d9dde6 !important; }
+.fc .fc-daygrid-more-link { color: #7cc0ea !important; }
+.fc .fc-button, .fc .fc-button:disabled { background-color: transparent !important; color: #c3cad8 !important; border-color: #485064 !important; }
+.fc .fc-button-primary:hover { background-color: #2f7fb5 !important; color: #ffffff !important; }
+.fc .fc-button-primary:not(:disabled).fc-button-active { background-color: #2f7fb5 !important; border-color: #2f7fb5 !important; color: #ffffff !important; }
+.fc .fc-prev-button.fc-button-primary:hover, .fc .fc-next-button.fc-button-primary:hover, .fc .fc-openMenuButton-button.fc-button:hover { background-color: transparent !important; color: #ffffff !important; }
+.fc .fc-createButton-button.fc-button, .fc .fc-filterButton-button.fc-button { background-color: #3d4555 !important; border-color: #485064 !important; color: #6bb6e6 !important; }
+
+/* 6) Secondary palette that Night Eye leaves unconverted (outline buttons, badges) */
+.text-secondary-700, .text-secondary-800, .text-secondary-900 { color: #ffffff !important; }
+.text-secondary-500, .text-secondary-600 { color: #a9b2c3 !important; }
+.hover\:bg-secondary-50:hover { background-color: #3d4555 !important; }
+.text-primary-800 { color: #7cc0ea !important; }
+.text-pink-800 { color: #f0a3c4 !important; }
+.bg-primary-100.text-primary-800 { background-color: rgba(56,189,248,.14) !important; }
+.bg-pink-100.text-pink-800 { background-color: rgba(244,114,182,.14) !important; }
