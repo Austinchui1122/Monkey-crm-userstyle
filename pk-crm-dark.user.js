@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Pest Killer CRM 柔和深色
 // @namespace    pestkiller-crm
-// @version      2.0
+// @version      2.1
 // @description  由 GitHub 自動同步 CRM 深色 CSS（配合 Night Eye 深色模式使用，唔掂預約色條）
 // @match        https://pestskillerhk.app/*
 // @run-at       document-start
@@ -10,14 +10,14 @@
 // @grant        GM_setValue
 // @grant        GM_registerMenuCommand
 // @connect      raw.githubusercontent.com
-// @updateURL    https://raw.githubusercontent.com/Austinchui1122/Monkey-crm-userstyle/main/pk-crm-dark.user.js
-// @downloadURL  https://raw.githubusercontent.com/Austinchui1122/Monkey-crm-userstyle/main/pk-crm-dark.user.js
+// @updateURL    https://raw.githubusercontent.com/Pest-Killer-HK/Monkey-crm-userstyle/main/pk-crm-dark.user.js
+// @downloadURL  https://raw.githubusercontent.com/Pest-Killer-HK/Monkey-crm-userstyle/main/pk-crm-dark.user.js
 // ==/UserScript==
 
 (function () {
   'use strict';
 
-  const CSS_URL = 'https://raw.githubusercontent.com/Austinchui1122/Monkey-crm-userstyle/main/pk-soft-dark.css';
+  const CSS_URL = 'https://raw.githubusercontent.com/Pest-Killer-HK/Monkey-crm-userstyle/main/pk-soft-dark.css';
   const MARK = '/* pk-soft-dark';          // 只接受以呢個標記開頭嘅回應，避免套用錯誤頁
   const CHECK_EVERY_MS = 10 * 60 * 1000;   // 最多每 10 分鐘問 GitHub 一次
 
